@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 92" role="img" aria-label="Highlighted technology stack">
+  <title>Highlighted technology stack</title>
+  <style>
+    text { font-family: monospace; }
+    .chip { fill: #09090b; stroke: #ffc300; stroke-width: 2; }
+    .dot { fill: #ffc300; }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none !important; } }
+    @keyframes pulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+    .dot { animation: pulse 2.4s ease-in-out infinite; }
+  </style>
+  <rect width="1100" height="92" rx="14" fill="#09090b" stroke="#303036"/>
+  <text x="28" y="27" font-size="13" fill="#ffc300">STACK / CORE TOOLS</text>
+  <g font-size="18" fill="#e4e4e7">
+    <rect class="chip" x="28" y="42" width="142" height="32" rx="8"/><text x="45" y="64">TypeScript</text>
+    <rect class="chip" x="184" y="42" width="112" height="32" rx="8"/><text x="201" y="64">React</text>
+    <rect class="chip" x="310" y="42" width="130" height="32" rx="8"/><text x="327" y="64">Next.js</text>
+    <rect class="chip" x="454" y="42" width="118" height="32" rx="8"/><text x="471" y="64">FastAPI</text>
+    <rect class="chip" x="586" y="42" width="108" height="32" rx="8"/><text x="603" y="64">Kotlin</text>
+    <rect class="chip" x="708" y="42" width="148" height="32" rx="8"/><text x="725" y="64">Jetpack Compose</text>
+    <rect class="chip" x="870" y="42" width="106" height="32" rx="8"/><text x="887" y="64">Python</text>
+  </g>
+  <circle class="dot" cx="1030" cy="58" r="7"/>
+</svg>

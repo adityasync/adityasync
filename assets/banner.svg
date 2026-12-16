@@ -1,5 +1,12 @@
 <svg viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
-  <defs>
+  <style>
+@keyframes assemble { from { transform:translateY(-20px); opacity:0 } to { transform:translateY(0); opacity:1 } }
+@keyframes pulse { 0%,100% { opacity:.35 } 50% { opacity:1 } }
+.plate { animation:assemble 1.2s ease-out both }
+.signal { animation:pulse 3s ease-in-out infinite }
+@media(prefers-reduced-motion:reduce) { .plate,.signal { animation:none } }
+</style>
+<defs>
     <pattern id="brickTile" width="120" height="60" patternUnits="userSpaceOnUse">
       <rect width="120" height="60" fill="#0A0A0A"/>
       <rect x="2" y="2" width="56" height="56" rx="4" fill="#141414"/>
@@ -33,7 +40,7 @@
   <rect x="3" y="3" width="1194" height="294" fill="none" stroke="#FFC300" stroke-width="3" opacity="0.5"/>
 
   <!-- raised yellow name-plate brick -->
-  <g>
+  <g class="plate">
     <rect x="55" y="70" width="640" height="160" rx="10" fill="#000000" opacity="0.5" transform="translate(6,8)"/>
     <rect x="55" y="70" width="640" height="160" rx="10" fill="url(#plateBody)" stroke="#000000" stroke-width="4"/>
 
@@ -51,7 +58,7 @@
 
     <text x="90" y="165" font-family="JetBrains Mono, monospace" font-size="52" font-weight="700" fill="#000000">ADITYA</text>
     <text x="90" y="200" font-family="JetBrains Mono, monospace" font-size="19" fill="#000000" opacity="0.8">$ whoami --engineer --systems --tech-noir</text>
-    <text x="90" y="222" font-family="JetBrains Mono, monospace" font-size="14" fill="#000000" opacity="0.6">computer engineering · data science minor · full-stack &amp; systems</text>
+    <text x="90" y="222" font-family="JetBrains Mono, monospace" font-size="14" fill="#000000" opacity="0.8">computer engineering · data science minor · full-stack &amp; systems</text>
   </g>
 
   <!-- small black 2x2 brick accent, bottom right -->

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 184" role="img" aria-label="Rotating developer notes">
+<title>Rotating developer notes</title>
+<style>text{font-family:monospace} .muted{fill:#a1a1aa} @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1100" height="184" rx="14" fill="#09090b"/>
+<rect x="1" y="1" width="1098" height="182" rx="14" fill="none" stroke="#303036"/>
+<style>
+@keyframes fact{0%,29%{opacity:1}33%,96%{opacity:0}100%{opacity:1}}
+.fact{opacity:0;animation:fact 15s infinite}.f1{opacity:1}.f2{animation-delay:5s}.f3{animation-delay:10s}
+@media(prefers-reduced-motion:reduce){.fact{display:none}.f1{display:block;opacity:1}}
+</style><text x="32" y="38" font-size="14" fill="#ffc300">STACK / ON REPEAT</text><g class="fact f1"><text x="32" y="108" font-size="30" fill="#e4e4e7">TypeScript / React / Next.js</text></g><g class="fact f2"><text x="32" y="108" font-size="30" fill="#e4e4e7">FastAPI / Python / PostgreSQL</text></g><g class="fact f3"><text x="32" y="108" font-size="30" fill="#e4e4e7">Kotlin / Compose / Android</text></g><text x="32" y="155" font-size="15" fill="#a1a1aa">PUBLIC TOOLKIT / CONTINUOUSLY EVOLVING</text></svg>

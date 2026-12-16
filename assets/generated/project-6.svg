@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 226" role="img" aria-label="onco-deploy public repository">
+<title>onco-deploy public repository</title>
+<style>text{font-family:monospace} .muted{fill:#a1a1aa} @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1100" height="226" rx="14" fill="#09090b"/>
+<rect x="1" y="1" width="1098" height="224" rx="14" fill="none" stroke="#303036"/>
+<text x="32" y="37" font-size="14" fill="#ffc300">BUILD / 06</text><text x="32" y="83" font-size="30" fill="#e4e4e7">onco-deploy</text><text x="32" y="122" font-size="18" fill="#a1a1aa">Explore the source, documentation, and latest updates on GitHub.</text><path d="M32 169 H1068" stroke="#303036"/><text x="32" y="202" font-size="17" fill="#ffc300">Python   /   0 stars   /   0 forks</text><text x="870" y="202" font-size="17" fill="#e4e4e7">VIEW SOURCE →</text></svg>

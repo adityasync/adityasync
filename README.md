@@ -1,238 +1,135 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Aditya"/>
-
-<br/><br/>
-
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&pause=1000&color=FFC300&center=true&vCenter=true&width=800&lines=Full-Stack+%2F+Systems+Developer;Building+Things+That+Actually+Ship;Stateless.+Curl-Friendly.+No+Fluff.)
+<img src="./assets/banner.svg" width="100%" alt="Aditya — full-stack and systems developer, Mumbai"/>
 
 </div>
 
-<div align="center">
 <img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
-
-<div align="center">
-
-![Snake animation](https://github.com/adityasync/adityasync/blob/output/github-snake-dark.svg)
-
-</div>
-
-<div align="center">
-<img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
 
 ## About
 
-I'm **Aditya** — a **Computer Engineering** graduate (Data Science minor). I build CLI-first APIs, stateless real-time systems, and interfaces with zero wasted pixels. My aesthetic is **tech-noir**: AMOLED black, zinc greys, monospace type, sharp geometry — pulled from Apple's restraint, Palantir's density, and F1's obsession with shaving milliseconds off everything.
+I'm **Aditya**, a **Computer Engineering graduate with a Data Science minor**, based in **Mumbai**. I build CLI-first APIs, stateless real-time systems, and focused interfaces.
 
-- **Building** curl-friendly, stateless, terminal-first developer tooling
-- **Shipping** AI-native products — from supply chain copilots to stock market cockpits
-- **Developing** native Android with Kotlin + Jetpack Compose for deep system control
-- **Running** Arch Linux + Hyprland as a daily driver
+My work spans full-stack products, AI/ML pipelines, and native Android development. I care about clear architecture, useful tools, and the details that make software feel fast.
 
-<div align="center">
+- **Systems:** curl-friendly APIs, streaming responses, and stateless services.
+- **Products:** practical AI tools and interfaces with a clear purpose.
+- **Mobile:** Kotlin and Jetpack Compose, with attention to native behavior.
+- **Design:** black, zinc, yellow, and a little brick-built personality.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-FFC300?style=for-the-badge&logoColor=black&labelColor=000000)](https://adityalabs.in)
-[![API](https://img.shields.io/badge/CLI_API-FFC300?style=for-the-badge&logo=curl&logoColor=black&labelColor=000000)](https://api.adityalabs.in)
-[![GitHub](https://img.shields.io/badge/GITHUB-FFC300?style=for-the-badge&logo=github&logoColor=black&labelColor=000000)](https://github.com/adityasync)
 
-</div>
-
-<div align="center">
 <img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
 
-<div align="center">
+## Featured projects
 
-## Tech Stack
+Selected from my public GitHub repositories. Pinned projects take priority; otherwise, this follows my six most recently updated projects.
 
-</div>
+<!-- PROJECTS:START -->
+[![pitwall-ai](./assets/generated/project-1.svg)](https://github.com/adityasync/pitwall-ai)
+
+[![price-pulse](./assets/generated/project-2.svg)](https://github.com/adityasync/price-pulse)
+
+[![ChainPilotAi](./assets/generated/project-3.svg)](https://github.com/adityasync/ChainPilotAi)
+
+[![zenit](./assets/generated/project-4.svg)](https://github.com/adityasync/zenit)
+
+[![OncoVision-X](./assets/generated/project-5.svg)](https://github.com/adityasync/OncoVision-X)
+
+[![onco-deploy](./assets/generated/project-6.svg)](https://github.com/adityasync/onco-deploy)
+<!-- PROJECTS:END -->
+
+[Browse all public repositories →](https://github.com/adityasync?tab=repositories)
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## Tech stack
 
 ### Languages
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Kotlin-000000?style=for-the-badge&logo=kotlin&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FFC300" height="72"/>
+  <img src="./assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="64" height="64"/>
+  <img src="./assets/icons/openjdk.svg" alt="Java" title="Java" width="64" height="64"/>
+  <img src="./assets/icons/python.svg" alt="Python" title="Python" width="64" height="64"/>
+  <img src="./assets/icons/kotlin.svg" alt="Kotlin" title="Kotlin" width="64" height="64"/>
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="64" height="64"/>
 </p>
 
 ### Frontend
 
 <p>
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=FFC300" height="72"/>
+  <img src="./assets/icons/react.svg" alt="React" title="React" width="64" height="64"/>
+  <img src="./assets/icons/nextdotjs.svg" alt="Next.js" title="Next.js" width="64" height="64"/>
+  <img src="./assets/icons/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="64" height="64"/>
 </p>
 
 ### Backend & APIs
 
 <p>
-  <img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-000000?style=for-the-badge&logo=springboot&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFC300" height="72"/>
+  <img src="./assets/icons/fastapi.svg" alt="FastAPI" title="FastAPI" width="64" height="64"/>
+  <img src="./assets/icons/springboot.svg" alt="Spring Boot" title="Spring Boot" width="64" height="64"/>
+  <img src="./assets/icons/nodedotjs.svg" alt="Node.js" title="Node.js" width="64" height="64"/>
 </p>
 
 ### Mobile
 
 <p>
-  <img src="https://img.shields.io/badge/Jetpack_Compose-000000?style=for-the-badge&logo=jetpackcompose&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Android-000000?style=for-the-badge&logo=android&logoColor=FFC300" height="72"/>
+  <img src="./assets/icons/jetpackcompose.svg" alt="Jetpack Compose" title="Jetpack Compose" width="64" height="64"/>
+  <img src="./assets/icons/android.svg" alt="Android" title="Android" width="64" height="64"/>
 </p>
 
 ### Databases
 
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=FFC300" height="72"/>
+  <img src="./assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="64" height="64"/>
+  <img src="./assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="64" height="64"/>
 </p>
 
 ### Tools & Environment
 
 <p>
-  <img src="https://img.shields.io/badge/Arch_Linux-000000?style=for-the-badge&logo=archlinux&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Wayland-000000?style=for-the-badge&logo=wayland&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=FFC300" height="72"/>
+  <img src="./assets/icons/archlinux.svg" alt="Arch Linux" title="Arch Linux" width="64" height="64"/>
+  <img src="./assets/icons/wayland.svg" alt="Wayland" title="Wayland" width="64" height="64"/>
+  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="64" height="64"/>
+  <img src="./assets/icons/vercel.svg" alt="Vercel" title="Vercel" width="64" height="64"/>
 </p>
 
 ### AI / Machine Learning
 
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&logo=opencv&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=FFC300" height="72"/>
+  <img src="./assets/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="64" height="64"/>
+  <img src="./assets/icons/tensorflow.svg" alt="TensorFlow" title="TensorFlow" width="64" height="64"/>
+  <img src="./assets/icons/scikitlearn.svg" alt="scikit--learn" title="scikit--learn" width="64" height="64"/>
+  <img src="./assets/icons/opencv.svg" alt="OpenCV" title="OpenCV" width="64" height="64"/>
+  <img src="./assets/icons/pandas.svg" alt="Pandas" title="Pandas" width="64" height="64"/>
+  <img src="./assets/icons/numpy.svg" alt="NumPy" title="NumPy" width="64" height="64"/>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Jupyter-000000?style=for-the-badge&logo=jupyter&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-000000?style=for-the-badge&logo=huggingface&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/XGBoost-000000?style=for-the-badge&logo=xgboost&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/Matplotlib-000000?style=for-the-badge&logo=plotly&logoColor=FFC300" height="72"/>
-  <img src="https://img.shields.io/badge/MediaPipe-000000?style=for-the-badge&logo=google&logoColor=FFC300" height="72"/>
+  <img src="./assets/icons/jupyter.svg" alt="Jupyter" title="Jupyter" width="64" height="64"/>
+  <img src="./assets/icons/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="64" height="64"/>
+  <img src="./assets/icons/plotly.svg" alt="Matplotlib" title="Matplotlib" width="64" height="64"/>
+  <img src="./assets/icons/google.svg" alt="MediaPipe" title="MediaPipe" width="64" height="64"/>
 </p>
 
-<div align="center">
-<img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
 
-<div align="center">
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## GitHub Statistics
 
-<img src="https://github-stats-extended.vercel.app/api?username=adityasync&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&border_radius=10&title_color=FFC300&icon_color=FFC300&bg_color=000000&text_color=D4D4D8" alt="GitHub Stats" height="200" />
-<!-- <img src="https://streak-stats.demolab.com/?user=adityasync&hide_border=true&border_radius=10&stroke=FFC300&background=000000&ring=FFC300&fire=FFC300&currStreakLabel=FFC300&sideLabels=D4D4D8&currStreakNum=D4D4D8&sideNums=D4D4D8&dates=71717A" alt="GitHub Streak" height="200" /> -->
+<p align="center">
+  <img src="https://camo.githubusercontent.com/f3117ddcf5e577034c60f15f09b72838df099d5029def2f3f53c470615ebf2e6/68747470733a2f2f6769746875622d73746174732d657874656e6465642e76657263656c2e6170702f6170693f757365726e616d653d61646974796173796e632673686f775f69636f6e733d7472756526636f756e745f707269766174653d7472756526696e636c7564655f616c6c5f636f6d6d6974733d7472756526686964655f626f726465723d7472756526626f726465725f7261646975733d3130267469746c655f636f6c6f723d4646433330302669636f6e5f636f6c6f723d4646433330302662675f636f6c6f723d30303030303026746578745f636f6c6f723d443444344438" alt="GitHub Statistics"/>
+</p>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=adityasync&layout=compact&hide_border=true&border_radius=10&title_color=FFC300&bg_color=000000&text_color=D4D4D8&langs_count=8" alt="Top Languages" height="200" />
+## Contribution arcade
 
-</div>
+<img src="./assets/generated/contributions.svg" width="100%" alt="Animated Pac-Man-style character and ghosts traversing a yellow contribution calendar"/>
 
-<div align="center">
+[View the contribution calendar on GitHub →](https://github.com/adityasync#year-list-container)
+
 <img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
 
-<div align="center">
+## Fun facts
 
-## Contribution Graph
+<img src="./assets/generated/facts.svg" width="100%" alt="Random developer facts, rotating every eight seconds"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adityasync&bg_color=000000&color=FFC300&line=FFC300&point=FFFFFF&area=true&area_color=FFC300&title_color=FFC300&hide_border=true" alt="Contribution Graph" width="100%" />
-
-<!-- <br/><br/>
-
-<img src="https://ghchart.rshah.org/FFC300/adityasync" alt="Yearly Contribution Calendar" width="100%" />
-
-</div> -->
-
-<div align="center">
-<img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Personal API — `api.adityalabs.in`
-Curl-friendly, stateless, CLI-first personal API on Next.js App Router. HMAC-signed minigames, chunked ASCII boot animations, and content negotiation between plain text and JSON — built for people who live in the terminal.
-
-### ZENIT
-An AI-native Indian stock market cockpit with Palantir-inspired density and a fully stateless SSE architecture.
-
-### ChainPilotAI
-Full-stack supply chain AI copilot — FastAPI, PostgreSQL, a scikit-learn ML pipeline, and GPT-4o streamed live over SSE. Built for the OpenAI × Outskill AI Builders Hackathon.
-
-### OncoVision-X
-Lung nodule detection using DCA-Net with Monte Carlo Dropout on the LUNA16 dataset — my flagship final-year project.
-
-</td>
-<td width="50%" valign="top">
-
-### Vinyl
-Ad-free Spotify WebView wrapper, rebuilt natively in Jetpack Compose + Kotlin for deep WebView and MediaSession control.
-
-### expenseMania
-GenZ-styled expense tracker — Next.js + Neon Postgres — with a Spotify-Wrapped-style breakdown and an AI-generated spending roast feature.
-
-### sinGes
-IEEE-format research paper on Indian Sign Language recognition using a hybrid 3D CNN-LSTM architecture.
-
-### Isometric Portfolio
-Lofi isometric Three.js interactive room as my portfolio root — clickable objects route to each subdomain project.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
-</div>
-
-## Fun Facts
-
-```javascript
-const aditya = {
-    role: "Software Engineer | AI & Data Science",
-    stack: ["React", "Next.js", "TypeScript", "FastAPI", "Spring Boot", "Kotlin"],
-    environment: "Arch Linux + Hyprland",
-    aesthetic: "AMOLED black, zinc greys, monospace — tech-noir",
-    influences: ["Apple", "Palantir", "Formula 1"],
-    currentlyBuilding: "api.adityalabs.in — a CLI-first personal API",
-    askMeAbout: ["Stateless SSE architectures", "Terminal-first UX", "AI/ML pipelines"],
-    motto: "Ship the system, not the slide deck."
-};
-```
-
-<div align="center">
-<img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
-
-<div align="center">
-
-## Developer Wisdom
-
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=2200&color=FFC300&center=true&vCenter=true&width=750&lines=Every+system+is+a+set+of+tradeoffs+pretending+to+be+a+decision.;Simplicity+is+a+feature%2C+not+an+afterthought.;State+is+the+enemy.+Design+for+statelessness+first.;Optimize+for+the+read%2C+debug+for+the+3am+incident.;Ship+small%2C+ship+often%2C+ship+with+conviction.)
-
-</div>
-
-<div align="center">
-<img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
-
-<div align="center">
-
-<img src="./assets/footer.svg" width="100%" alt=""/>
-
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=adityasync&label=Profile%20Views&color=FFC300&style=for-the-badge&labelColor=000000)
-![GitHub Followers](https://img.shields.io/github/followers/adityasync?style=for-the-badge&color=FFC300&labelColor=000000)
-![Stars](https://img.shields.io/github/stars/adityasync?style=for-the-badge&color=FFC300&labelColor=000000)
-
-</div>
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by — built brick by brick, one commit at a time"/>

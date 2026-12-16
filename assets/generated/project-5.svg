@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 226" role="img" aria-label="OncoVision-X public repository">
+<title>OncoVision-X public repository</title>
+<style>text{font-family:monospace} .muted{fill:#a1a1aa} @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1100" height="226" rx="14" fill="#09090b"/>
+<rect x="1" y="1" width="1098" height="224" rx="14" fill="none" stroke="#303036"/>
+<text x="32" y="37" font-size="14" fill="#ffc300">BUILD / 05</text><text x="32" y="83" font-size="30" fill="#e4e4e7">OncoVision-X</text><text x="32" y="122" font-size="18" fill="#a1a1aa">OncoVision-X transforms complex chest CT volumes into clear findings, actionable next</text><text x="32" y="147" font-size="18" fill="#a1a1aa">steps, and a professional results workflow built for serious medical review.</text><path d="M32 169 H1068" stroke="#303036"/><text x="32" y="202" font-size="17" fill="#ffc300">Python   /   1 stars   /   0 forks</text><text x="870" y="202" font-size="17" fill="#e4e4e7">VIEW SOURCE →</text></svg>

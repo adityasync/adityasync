@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 164" role="img" aria-label="Random developer facts, rotating every eight seconds">
+<title>Random developer facts, rotating every eight seconds</title>
+<style>text{font-family:monospace} .muted{fill:#a1a1aa} @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1100" height="164" rx="14" fill="#09090b"/>
+<rect x="1" y="1" width="1098" height="162" rx="14" fill="none" stroke="#303036"/>
+<style>
+@keyframes fact{0%,28%{opacity:1}33%,99%{opacity:0}100%{opacity:1}}
+.fact{opacity:0;animation:fact 24s infinite}.first{opacity:1}
+@media(prefers-reduced-motion:reduce){.fact{display:none}.first{display:block;opacity:1}}
+</style><text x="32" y="38" font-size="16" fill="#ffc300">DID YOU KNOW? / DEVELOPER FACTS</text><g class="fact first" style="animation-delay:0s"><text x="32" y="96" font-size="25" fill="#e4e4e7">Hexadecimal packs four binary digits into one character.</text></g><g class="fact " style="animation-delay:8s"><text x="32" y="96" font-size="25" fill="#e4e4e7">A stack is last in, first out. A queue is first in, first out.</text></g><g class="fact " style="animation-delay:16s"><text x="32" y="96" font-size="25" fill="#e4e4e7">UTF-8 encodes a Unicode code point in one to four bytes.</text></g></svg>
