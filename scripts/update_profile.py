@@ -160,9 +160,11 @@ def arcade(source):
 def generate(repos, pins, calendar, owner):
     selected, pinned, all_public = select(repos, pins, owner)
     # Validate the calendar before writing anything.
-    graph = arcade(calendar)
+    parsed_calendar = Calendar()
+    parsed_calendar.feed(calendar)
+    if len(parsed_calendar.days) < 300:
+        raise ValueError('Incomplete calendar; preserving existing assets')
     OUT.mkdir(exist_ok=True)
-    (OUT/'contributions.svg').write_text(graph)
     (OUT/'facts.svg').write_text(developer_facts())
     card_url = f'https://github-stats-extended.vercel.app/api?username={owner}&show_icons=true&include_all_commits=true&hide_border=true&border_radius=10&title_color=FFC300&icon_color=FFC300&bg_color=000000&text_color=D4D4D8'
     try:
@@ -246,7 +248,7 @@ def generate(repos, pins, calendar, owner):
         if count != 1:
             raise ValueError(f'Expected one {key} marker pair')
     (ROOT/'README.md').write_text(readme)
-    print(f'Generated {len(selected)} project cards, public stats, and {len(graph)} bytes of contribution SVG.')
+    print(f'Generated {len(selected)} project cards, public stats, activity charts, and developer facts.')
 
 
 def main():

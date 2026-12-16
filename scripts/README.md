@@ -12,7 +12,7 @@ The daily workflow also supports **Actions → Refresh public profile → Run wo
 - Project descriptions come from repository metadata. Contact-like email addresses and long phone-like numbers are redacted in generated SVG text. Keep public repository descriptions suitable for publication; the generator cannot identify every kind of sensitive identifier.
 - No profile biography, university identifiers, contact details, commit messages, or event payloads are requested. Education and city appear only in manually maintained profile content.
 
-The arcade is a decorative Pac-Man-style SVG animation, not an interactive game. Cells retain GitHub's contribution intensity; pellets fade as the character passes. Reduced-motion preferences hide the moving characters and keep the calendar visible.
+Gitropolis is a decorative metropolitan SVG generated from the public contribution calendar. Dates are remapped into a wide 42 × 9 city, with activity driving building tiers and the busiest dates placed downtown. City structures and districts are marked as simulated metrics. Reduced-motion preferences hide moving vehicles and preserve the static city.
 
 ## Validation
 

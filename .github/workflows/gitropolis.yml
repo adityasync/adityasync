@@ -1,0 +1,33 @@
+name: Refresh Gitropolis
+on:
+  schedule:
+    - cron: '41 */12 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/gitropolis*.py', 'scripts/test_gitropolis.py', '.github/workflows/gitropolis.yml']
+permissions:
+  contents: write
+concurrency:
+  group: public-profile-refresh
+  cancel-in-progress: false
+jobs:
+  city:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate contribution mapping
+        run: python3 -m unittest discover -s scripts -p 'test_gitropolis.py'
+      - name: Render city
+        env:
+          OWNER: ${{ github.repository_owner }}
+        run: python3 scripts/gitropolis.py --owner "$OWNER"
+      - name: Save city
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/generated/gitropolis.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'chore: refresh Gitropolis'
+          git push
